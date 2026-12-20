@@ -1,174 +1,502 @@
 {
-  "last_updated": "2026-12-19T02:55:11.418733+00:00",
+  "last_updated": "2026-12-20T02:40:03.723424+00:00",
   "total": 135,
   "articles": [
     {
-      "title": "Kronologi pengemudi mobil tabrak 12 motor hingga dikeroyok",
-      "link": "https://kepri.antaranews.com/berita/277910/kronologi-pengemudi-mobil-tabrak-12-motor-hingga-dikeroyok",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/113230.jpg\" />Direktorat Lalu Lintas (Ditlantas) Polda Metro Jaya memaparkan kronologi kecelakaan lalu lintas yang berujung pengeroyokan terhadap pengemudi mobil berinisial GZ (25) di kawasan Bulungan, Jakarta Sela",
-      "published": "2026-12-19T02:44:34+00:00",
+      "title": "Aksi protes biaya hidup kian naik berujung penangkapan di Prancis",
+      "link": "https://www.antaranews.com/berita/5929463/aksi-protes-biaya-hidup-kian-naik-berujung-penangkapan-di-prancis",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/thumbs_b_c_5b788ea5107e0ddf02be06e8a27b2c9c.jpg\" />Pemerintah Prancis, Sabtu (19/12), melaporkan puluhan tindak penangkapan seiring berlangsungnya demonstrasi di beberapa ...",
+      "published": "2026-12-20T02:33:39+00:00",
+      "source": "Antara Nasional",
+      "color": "#457b9d"
+    },
+    {
+      "title": "UGM perkuat reputasi global tanpa tinggalkan pengabdian masyarakat",
+      "link": "https://www.antaranews.com/berita/5929460/ugm-perkuat-reputasi-global-tanpa-tinggalkan-pengabdian-masyarakat",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/20/0401d431-c053-4b38-9720-3da5909eb835.jpeg\" />Universitas Gadjah Mada (UGM) terus memperkuat reputasi di tingkat global tanpa meninggalkan peran pengabdian kepada ...",
+      "published": "2026-12-20T02:31:21+00:00",
+      "source": "Antara Nasional",
+      "color": "#457b9d"
+    },
+    {
+      "title": "Dharma Jaya dukung Gerakan Pangan Murah lewat mobil daging keliling",
+      "link": "https://www.antaranews.com/berita/5929457/dharma-jaya-dukung-gerakan-pangan-murah-lewat-mobil-daging-keliling",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/20/IMG_4546.v1.jpg\" />Perumda Dharma Jaya turut menjalankan program Gerakan Pangan Murah (GPM) yang diluncurkan Gubernur DKI Jakarta Pramono ...",
+      "published": "2026-12-20T02:26:38+00:00",
+      "source": "Antara Nasional",
+      "color": "#457b9d"
+    },
+    {
+      "title": "Kebiasaan makan sehat yang keliru pengaruhi risiko penyakit jantung",
+      "link": "https://www.antaranews.com/berita/5929454/kebiasaan-makan-sehat-yang-keliru-pengaruhi-risiko-penyakit-jantung",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2025/08/13/pexels-olly-3790797.jpg\" />Sejumlah ahli gizi mengatakan makanan atau minuman yang kerap dianggap sebagai pilihan sehat ternyata dapat memengaruhi ...",
+      "published": "2026-12-20T02:19:29+00:00",
+      "source": "Antara Nasional",
+      "color": "#457b9d"
+    },
+    {
+      "title": "Empat RT di Jaktim tergenang air imbas curah hujan tinggi",
+      "link": "https://www.antaranews.com/berita/5929451/empat-rt-di-jaktim-tergenang-air-imbas-curah-hujan-tinggi",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/banjir-akibat-hujan-deras-di-jakarta-2933360.jpg\" />Badan Penanggulangan Bencana Daerah (BPBD) DKI Jakarta menyampaikan empat rukun tetangga (RT) di Kelurahan Kampung ...",
+      "published": "2026-12-20T02:19:21+00:00",
+      "source": "Antara Nasional",
+      "color": "#457b9d"
+    },
+    {
+      "title": "Ancaman keamanan siber meningkat, bank di Malaysia batasi transaksi",
+      "link": "https://www.antaranews.com/berita/5929448/ancaman-keamanan-siber-meningkat-bank-di-malaysia-batasi-transaksi",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2025/01/14/IMG_4652.jpg\" />Sejumlah bank di Malaysia memberlakukan pembatasan sementara nilai transaksi maksimal 10.000 ringgit Malaysia (sekitar ...",
+      "published": "2026-12-20T02:09:05+00:00",
+      "source": "Antara Nasional",
+      "color": "#457b9d"
+    },
+    {
+      "title": "Pertamina Patra Niaga Dukung Kemandirian Aspal Nasional melalui Implementasi Aspal Merah Putih di Istana Negara",
+      "link": "https://www.antaranews.com/berita/5929445/pertamina-patra-niaga-dukung-kemandirian-aspal-nasional-melalui-implementasi-aspal-merah-putih-di-istana-negara",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/20/1000113186.jpg\" />Jakarta (ANTARA) &ndash; PT Pertamina Patra Niaga memperkuat kontribusinya dalam mendukung kemandirian industri aspal ...",
+      "published": "2026-12-20T02:03:09+00:00",
+      "source": "Antara Nasional",
+      "color": "#457b9d"
+    },
+    {
+      "title": "Raphinha dua gol, Barcelona libas Real Sociedad 3-0",
+      "link": "https://www.antaranews.com/berita/5929442/raphinha-dua-gol-barcelona-libas-real-sociedad-3-0",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2025/12/22/Barca.jpg\" />Barcelona&nbsp;melibas Real Sociedad 3-0 dalam pertandingan pekan ke-18 Liga Spanyol 2026/2027 di Spotify Camp Nou pada ...",
+      "published": "2026-12-20T01:51:22+00:00",
+      "source": "Antara Nasional",
+      "color": "#457b9d"
+    },
+    {
+      "title": "Media: Kebakaran kereta di Jerman lukai tujuh penumpang",
+      "link": "https://www.antaranews.com/berita/5929439/media-kebakaran-kereta-di-jerman-lukai-tujuh-penumpang",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2024/10/03/ilustrasi-stasiun-kereta-Jerman-Berlin.jpg\" />Kebakaran terjadi pada sebuah kereta cepat ICE di kota Bielefeld, Jerman barat, dan mengakibatkan tujuh orang terluka, ...",
+      "published": "2026-12-20T01:49:35+00:00",
+      "source": "Antara Nasional",
+      "color": "#457b9d"
+    },
+    {
+      "title": "DPP Perempuan Bangsa suarakan tolak pajak pembalut jelang Hari Ibu",
+      "link": "https://www.antaranews.com/berita/5929436/dpp-perempuan-bangsa-suarakan-tolak-pajak-pembalut-jelang-hari-ibu",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/20/WhatsApp-Image-2026-12-20-at-08.21.26.jpeg\" />DPP Perempuan Bangsa menyuarakan penolakan atas pajak untuk pembalut pada hari bebas kendaraan bermotor atau car free ...",
+      "published": "2026-12-20T01:45:37+00:00",
+      "source": "Antara Nasional",
+      "color": "#457b9d"
+    },
+    {
+      "title": "Korban tewas akibat bentrokan di Bangladesh jadi 6 orang, 100 terluka",
+      "link": "https://www.antaranews.com/berita/5929433/korban-tewas-akibat-bentrokan-di-bangladesh-jadi-6-orang-100-terluka",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2024/08/07/aksi-unjuk-rasa-mahasiswa-di-Dhaka.jpg\" />Jumlah korban tewas akibat bentrokan di Dhaka, Bangladesh, antara anggota partai Liga Awami dan aparat penegak hukum ...",
+      "published": "2026-12-20T01:39:01+00:00",
+      "source": "Antara Nasional",
+      "color": "#457b9d"
+    },
+    {
+      "title": "Hari Bela Negara, dosen ilmu sejarah ulas diplomasi beras RI ke India",
+      "link": "https://www.antaranews.com/berita/5929430/hari-bela-negara-dosen-ilmu-sejarah-ulas-diplomasi-beras-ri-ke-india",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/IMG_20261219_154428.jpg\" />Dosen Ilmu Sejarah Universitas Negeri Yogyakarta Muhammad Yuanda Zara dalam peringatan Hari Bela Negara mengulas ...",
+      "published": "2026-12-20T01:34:18+00:00",
+      "source": "Antara Nasional",
+      "color": "#457b9d"
+    },
+    {
+      "title": "Sejumlah makanan bantu kenyangkan perut lebih lama dibanding roti",
+      "link": "https://www.antaranews.com/berita/5929427/sejumlah-makanan-bantu-kenyangkan-perut-lebih-lama-dibanding-roti",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2021/12/04/cemilan.jpg\" />Memilih makanan yang mengandung protein dan serat &nbsp;tinggi membantu menciptakan rasa kenyang yang lebih lama dan ...",
+      "published": "2026-12-20T01:08:10+00:00",
+      "source": "Antara Nasional",
+      "color": "#457b9d"
+    },
+    {
+      "title": "Kemenekraf dorong Banda Aceh kembangkan industri parfum berbasis nilam",
+      "link": "https://www.antaranews.com/berita/5929424/kemenekraf-dorong-banda-aceh-kembangkan-industri-parfum-berbasis-nilam",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/20/1000692951.jpg\" />Kementerian Ekonomi Kreatif mendorong pengembangan industri kreatif berbasis potensi lokal di Banda Aceh, salah satunya ...",
+      "published": "2026-12-20T01:07:45+00:00",
+      "source": "Antara Nasional",
+      "color": "#457b9d"
+    },
+    {
+      "title": "Prabowo tekankan keselamatan rakyat hadapi cuaca ekstrem jelang Nataru",
+      "link": "https://www.antaranews.com/berita/5929421/prabowo-tekankan-keselamatan-rakyat-hadapi-cuaca-ekstrem-jelang-nataru",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/20/1000047879.jpg\" />Sekretaris Kabinet Teddy Indra Wijaya menyampaikan Presiden Prabowo Subianto memberikan perhatian khusus terhadap ...",
+      "published": "2026-12-20T00:46:50+00:00",
+      "source": "Antara Nasional",
+      "color": "#457b9d"
+    },
+    {
+      "title": "AC Milan vs Como 1-1, Gol Nico Paz buyarkan kemenangan tuan rumah",
+      "link": "https://kepri.antaranews.com/berita/277964/ac-milan-vs-como-1-1-gol-nico-paz-buyarkan-kemenangan-tuan-rumah",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/20/1001847230.jpg\" />AC Milan harus puas berbagi angka saat menjamu Como 1907 dengan skor 1-1 pada laga Liga Italia di San Siro, Minggu (20/12) dini hari WIB. Gol pembuka Christian Pulisic di paruh pertama mampu dibal",
+      "published": "2026-12-20T00:23:09+00:00",
       "source": "Antara Kepri",
       "color": "#e63946"
     },
     {
-      "title": "Kronologi pengemudi mobil tabrak 12 motor hingga dikeroyok",
-      "link": "https://kepri.antaranews.com/berita/277910/kronologi-pengemudi-mobil-tabrak-12-motor-hingga-dikeroyok",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/113230.jpg\" />Direktorat Lalu Lintas (Ditlantas) Polda Metro Jaya memaparkan kronologi kecelakaan lalu lintas yang berujung pengeroyokan terhadap pengemudi mobil berinisial GZ (25) di kawasan Bulungan, Jakarta Sela",
-      "published": "2026-12-19T02:44:34+00:00",
+      "title": "AC Milan vs Como 1-1, Gol Nico Paz buyarkan kemenangan tuan rumah",
+      "link": "https://kepri.antaranews.com/berita/277964/ac-milan-vs-como-1-1-gol-nico-paz-buyarkan-kemenangan-tuan-rumah",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/20/1001847230.jpg\" />AC Milan harus puas berbagi angka saat menjamu Como 1907 dengan skor 1-1 pada laga Liga Italia di San Siro, Minggu (20/12) dini hari WIB. Gol pembuka Christian Pulisic di paruh pertama mampu dibal",
+      "published": "2026-12-20T00:23:09+00:00",
       "source": "Antara Kepri Top News",
       "color": "#c1121f"
     },
     {
-      "title": "Dirut Bulog fokus jaga ketahanan pangan di tengah isu calon Mentan",
-      "link": "https://www.antaranews.com/berita/5928497/dirut-bulog-fokus-jaga-ketahanan-pangan-di-tengah-isu-calon-mentan",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/1000249321.jpg\" />Direktur Utama Perum Bulog Ahmad Rizal Ramdhani menegaskan tetap fokus menjalankan tugas menjaga ketahanan pangan ...",
-      "published": "2026-12-19T02:39:19+00:00",
-      "source": "Antara Nasional",
-      "color": "#457b9d"
+      "title": "AC Milan vs Como 1-1, Gol Nico Paz buyarkan kemenangan tuan rumah",
+      "link": "https://kepri.antaranews.com/berita/277964/ac-milan-vs-como-1-1-gol-nico-paz-buyarkan-kemenangan-tuan-rumah",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/20/1001847230.jpg\" />AC Milan harus puas berbagi angka saat menjamu Como 1907 dengan skor 1-1 pada laga Liga Italia di San Siro, Minggu (20/12) dini hari WIB. Gol pembuka Christian Pulisic di paruh pertama mampu dibal",
+      "published": "2026-12-20T00:23:09+00:00",
+      "source": "Antara Kepri Olahraga",
+      "color": "#f77f00"
     },
     {
-      "title": "31 RT di Jakarta Timur tergenang akibat luapan Kali Ciliwung",
-      "link": "https://www.antaranews.com/berita/5928494/31-rt-di-jakarta-timur-tergenang-akibat-luapan-kali-ciliwung",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/17/banjir-di-jakarta-2931905.jpg\" />Badan Penanggulangan Bencana Daerah (BPBD) DKI Jakarta mencatat sebanyak 31 Rukun Tetangga (RT) di Jakarta Timur ...",
-      "published": "2026-12-19T02:16:40+00:00",
-      "source": "Antara Nasional",
-      "color": "#457b9d"
-    },
-    {
-      "title": "Kronologi pengemudi mobil tabrak 12 motor hingga dikeroyok di Bulungan",
-      "link": "https://www.antaranews.com/berita/5928491/kronologi-pengemudi-mobil-tabrak-12-motor-hingga-dikeroyok-di-bulungan",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/113230.jpg\" />Direktorat Lalu Lintas (Ditlantas) Polda Metro Jaya memaparkan kronologi kecelakaan lalu lintas yang berujung ...",
-      "published": "2026-12-19T02:12:21+00:00",
-      "source": "Antara Nasional",
-      "color": "#457b9d"
-    },
-    {
-      "title": "Gunung Semeru kembali erupsi",
-      "link": "https://kepri.antaranews.com/berita/277907/gunung-semeru-kembali-erupsi",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/1001411076.jpg\" />Gunung Semeru di perbatasan Kabupaten Lumajang dan Malang, Jawa Timur kembali erupsi dengan tinggi letusan 1,1 kilometer (km) di atas puncak pada Sabtu pagi.&quot;Telah terjadi erupsi Gunung Semer",
-      "published": "2026-12-19T02:05:50+00:00",
+      "title": "Sassuolo vs Parma 4-1, Jay Idzes sumbang assist dan tampil solid",
+      "link": "https://kepri.antaranews.com/berita/277961/sassuolo-vs-parma-4-1-jay-idzes-sumbang-assist-dan-tampil-solid",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/04/26/1000033142.jpg\" />Bek timnas Indonesia Jay Idzes turut menyumbang satu assist saat Sassuolo bangkit untuk menaklukkan Parma dengan skor telak 4-1 dalam lanjutan Liga Italia di Mapei Stadium, Sabtu (19/12). Umpan Id",
+      "published": "2026-12-19T23:54:15+00:00",
       "source": "Antara Kepri",
       "color": "#e63946"
     },
     {
-      "title": "Gunung Semeru kembali erupsi",
-      "link": "https://kepri.antaranews.com/berita/277907/gunung-semeru-kembali-erupsi",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/1001411076.jpg\" />Gunung Semeru di perbatasan Kabupaten Lumajang dan Malang, Jawa Timur kembali erupsi dengan tinggi letusan 1,1 kilometer (km) di atas puncak pada Sabtu pagi.&quot;Telah terjadi erupsi Gunung Semer",
-      "published": "2026-12-19T02:05:50+00:00",
+      "title": "Sassuolo vs Parma 4-1, Jay Idzes sumbang assist dan tampil solid",
+      "link": "https://kepri.antaranews.com/berita/277961/sassuolo-vs-parma-4-1-jay-idzes-sumbang-assist-dan-tampil-solid",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/04/26/1000033142.jpg\" />Bek timnas Indonesia Jay Idzes turut menyumbang satu assist saat Sassuolo bangkit untuk menaklukkan Parma dengan skor telak 4-1 dalam lanjutan Liga Italia di Mapei Stadium, Sabtu (19/12). Umpan Id",
+      "published": "2026-12-19T23:54:15+00:00",
       "source": "Antara Kepri Top News",
       "color": "#c1121f"
     },
     {
-      "title": "Simak lagi warta tentang konser Taeyong NCT, rekor Danza Z",
-      "link": "https://www.antaranews.com/berita/5928488/simak-lagi-warta-tentang-konser-taeyong-nct-rekor-danza-z",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2023/06/07/Fxl2j1yaQAATbm6.jpeg\" />Kanal hiburan, gaya hidup, teknologi, dan otomotif ANTARA pada Jumat (18/12) di antaranya menyajikan warta tentang ...",
-      "published": "2026-12-19T02:01:22+00:00",
-      "source": "Antara Nasional",
-      "color": "#457b9d"
+      "title": "Sassuolo vs Parma 4-1, Jay Idzes sumbang assist dan tampil solid",
+      "link": "https://kepri.antaranews.com/berita/277961/sassuolo-vs-parma-4-1-jay-idzes-sumbang-assist-dan-tampil-solid",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/04/26/1000033142.jpg\" />Bek timnas Indonesia Jay Idzes turut menyumbang satu assist saat Sassuolo bangkit untuk menaklukkan Parma dengan skor telak 4-1 dalam lanjutan Liga Italia di Mapei Stadium, Sabtu (19/12). Umpan Id",
+      "published": "2026-12-19T23:54:15+00:00",
+      "source": "Antara Kepri Olahraga",
+      "color": "#f77f00"
     },
     {
-      "title": "KAI Jember waspadai empat titik rawan saat cuaca ekstrem selama Nataru",
-      "link": "https://www.antaranews.com/berita/5928485/kai-jember-waspadai-empat-titik-rawan-saat-cuaca-ekstrem-selama-nataru",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/1001410180.jpg\" />PT Kereta Api Indonesia (Persero) Daerah Operasi (Daop) 9 Jember mewaspadai empat titik rawan bencana saat cuaca ...",
-      "published": "2026-12-19T01:48:17+00:00",
-      "source": "Antara Nasional",
-      "color": "#457b9d"
-    },
-    {
-      "title": "Ragunan prediksi 100 ribu pengunjung saat libur Tahun Baru 2027",
-      "link": "https://www.antaranews.com/berita/5928482/ragunan-prediksi-100-ribu-pengunjung-saat-libur-tahun-baru-2027",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/1001207947.jpg\" />Pengelola Taman Margasatwa Ragunan, Jakarta Selatan, memprediksi jumlah kunjungan wisatawan mencapai 100 ribu ...",
-      "published": "2026-12-19T01:40:00+00:00",
-      "source": "Antara Nasional",
-      "color": "#457b9d"
-    },
-    {
-      "title": "Mahasiswa Trisakti olah air Sungai Grogol untuk siram tanaman kampus",
-      "link": "https://www.antaranews.com/berita/5928479/mahasiswa-trisakti-olah-air-sungai-grogol-untuk-siram-tanaman-kampus",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/1000553315.jpg\" />Mahasiswa Fakultas Arsitektur Lanskap dan Teknologi Lingkungan (FALTL) Universitas Trisakti mengembangkan sistem ...",
-      "published": "2026-12-19T01:32:49+00:00",
-      "source": "Antara Nasional",
-      "color": "#457b9d"
-    },
-    {
-      "title": "Penerima PIP 2026 diminta aktivasi rekening, batas akhir 31 Desember",
-      "link": "https://www.antaranews.com/berita/5928476/penerima-pip-2026-diminta-aktivasi-rekening-batas-akhir-31-desember",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/1001823364.jpg\" />Pemerintah melalui Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen) menghadirkan Program Indonesia Pintar ...",
-      "published": "2026-12-19T01:31:44+00:00",
-      "source": "Antara Nasional",
-      "color": "#457b9d"
-    },
-    {
-      "title": "NHM bangun fasilitas air bersih akhiri penantian warga Halmahera Utara",
-      "link": "https://www.antaranews.com/berita/5928473/nhm-bangun-fasilitas-air-bersih-akhiri-penantian-warga-halmahera-utara",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/NHM-serah-terima-air-bersih.jpeg\" />PT Nusa Halmahera Minerals (NHM) melalui program NHM Peduli membangun fasilitas air bersih di Desa Toliwang, Kecamatan ...",
-      "published": "2026-12-19T01:26:35+00:00",
-      "source": "Antara Nasional",
-      "color": "#457b9d"
-    },
-    {
-      "title": "BMKG prakirakan cuaca sebagian besar Indonesia hujan ringan Sabtu",
-      "link": "https://www.antaranews.com/berita/5928470/bmkg-prakirakan-cuaca-sebagian-besar-indonesia-hujan-ringan-sabtu",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/17/IMG-20261120-WA0017.jpg\" />Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) memprakirakan cuaca sebagian besar wilayah di Indonesia berpotensi ...",
-      "published": "2026-12-19T01:26:30+00:00",
-      "source": "Antara Nasional",
-      "color": "#457b9d"
-    },
-    {
-      "title": "PTPN I Integrasikan Optimalisasi Aset dan Prinsip ESG,  Agrowisata Dorong Ekonomi dan Kelestarian Lingkungan",
-      "link": "https://www.antaranews.com/berita/5928467/ptpn-i-integrasikan-optimalisasi-aset-dan-prinsip-esg-agrowisata-dorong-ekonomi-dan-kelestarian-lingkungan",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/1000112649.jpg\" />PT Perkebunan Nusantara I (PTPN I) memperkuat strategi optimalisasi aset perkebunan melalui pengembangan agrowisata ...",
-      "published": "2026-12-19T01:25:13+00:00",
-      "source": "Antara Nasional",
-      "color": "#457b9d"
-    },
-    {
-      "title": "Gunung Semeru kembali erupsi dengan tinggi letusan 1,1 km",
-      "link": "https://www.antaranews.com/berita/5928464/gunung-semeru-kembali-erupsi-dengan-tinggi-letusan-11-km",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/1001411076.jpg\" />Gunung Semeru di perbatasan Kabupaten Lumajang dan Malang, Jawa Timur kembali erupsi dengan tinggi letusan 1,1 ...",
-      "published": "2026-12-19T01:23:54+00:00",
-      "source": "Antara Nasional",
-      "color": "#457b9d"
-    },
-    {
-      "title": "Mary Kay Menunjuk Deanna Fell Sebagai Chief Supply Chain Officer Untuk Memperkuat Operasional Global yang Siap Menghadapi Masa Depan",
-      "link": "https://www.antaranews.com/berita/5928461/mary-kay-menunjuk-deanna-fell-sebagai-chief-supply-chain-officer-untuk-memperkuat-operasional-global-yang-siap-menghadapi-masa-depan",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/DEANNA-FELL.jpg\" />- Mary Kay Inc. adalah perusahaan kecantikan ikonik dan pemimpin industri penjualan langsung. Hari ini Mary Kay ...",
-      "published": "2026-12-19T01:16:05+00:00",
-      "source": "Antara Nasional",
-      "color": "#457b9d"
-    },
-    {
-      "title": "Hainan Airlines luncurkan penerbangan langsung RI-Tiongkok dari Batam",
-      "link": "https://www.antaranews.com/berita/5928458/hainan-airlines-luncurkan-penerbangan-langsung-ri-tiongkok-dari-batam",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/WhatsApp-Image-2026-12-19-at-06.16.51.jpeg\" />Maskapai layanan&nbsp;asal Tiongkok, Hainan Airlines, memastikan kesiapan penerbangan terjadwal langsung rute indonesia ...",
-      "published": "2026-12-19T01:14:43+00:00",
-      "source": "Antara Nasional",
-      "color": "#457b9d"
-    },
-    {
-      "title": "Kemarin, amplop nikah disetor ke bupati hingga tersangka baru makar",
-      "link": "https://www.antaranews.com/berita/5928455/kemarin-amplop-nikah-disetor-ke-bupati-hingga-tersangka-baru-makar",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/17/polri-pecat-mantan-kadiv-propam-ak-2932199.jpg\" />Berbagai peristiwa hukum kemarin yang menjadi sorotan, di antaranya pejabat di Sukoharjo mengaku pakai uang sumbangan ...",
-      "published": "2026-12-19T01:14:29+00:00",
-      "source": "Antara Nasional",
-      "color": "#457b9d"
-    },
-    {
-      "title": "Liverpool vs Tottenham: De Zerbi siap tampil berani di Anfield",
-      "link": "https://kepri.antaranews.com/berita/277904/liverpool-vs-tottenham-de-zerbi-siap-tampil-berani-di-anfield",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/07/IMG_20261207_031321.jpg\" />Pelatih Tottenham Hotspur Roberto De Zerbi menegaskan anak asuhnya siap tampil berani guna memburu kemenangan atas Liverpool pada laga pekan ke-16 Liga Inggris 2026/2027 di Stadion Anfiel",
-      "published": "2026-12-19T01:10:25+00:00",
+      "title": "Cuaca Kepri hari ini, Batam berpotensi diguyur hujan sepanjang hari",
+      "link": "https://kepri.antaranews.com/berita/277958/cuaca-kepri-hari-ini-batam-berpotensi-diguyur-hujan-sepanjang-hari",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/09/banjir-luapan-sungai-siak-di-pekanbaru-2926807.jpg\" />Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) Stasiun Meteorologi Kelas I Hang Nadim Batam memprakirakan kondisi cuaca di wilayah Kepulauan Riau pada har",
+      "published": "2026-12-19T23:45:32+00:00",
       "source": "Antara Kepri",
       "color": "#e63946"
     },
     {
-      "title": "Liverpool vs Tottenham: De Zerbi siap tampil berani di Anfield",
-      "link": "https://kepri.antaranews.com/berita/277904/liverpool-vs-tottenham-de-zerbi-siap-tampil-berani-di-anfield",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/07/IMG_20261207_031321.jpg\" />Pelatih Tottenham Hotspur Roberto De Zerbi menegaskan anak asuhnya siap tampil berani guna memburu kemenangan atas Liverpool pada laga pekan ke-16 Liga Inggris 2026/2027 di Stadion Anfiel",
-      "published": "2026-12-19T01:10:25+00:00",
+      "title": "Cuaca Kepri hari ini, Batam berpotensi diguyur hujan sepanjang hari",
+      "link": "https://kepri.antaranews.com/berita/277958/cuaca-kepri-hari-ini-batam-berpotensi-diguyur-hujan-sepanjang-hari",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/09/banjir-luapan-sungai-siak-di-pekanbaru-2926807.jpg\" />Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) Stasiun Meteorologi Kelas I Hang Nadim Batam memprakirakan kondisi cuaca di wilayah Kepulauan Riau pada har",
+      "published": "2026-12-19T23:45:32+00:00",
       "source": "Antara Kepri Top News",
       "color": "#c1121f"
+    },
+    {
+      "title": "Cuaca Kepri hari ini, Batam berpotensi diguyur hujan sepanjang hari",
+      "link": "https://kepri.antaranews.com/berita/277958/cuaca-kepri-hari-ini-batam-berpotensi-diguyur-hujan-sepanjang-hari",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/09/banjir-luapan-sungai-siak-di-pekanbaru-2926807.jpg\" />Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) Stasiun Meteorologi Kelas I Hang Nadim Batam memprakirakan kondisi cuaca di wilayah Kepulauan Riau pada har",
+      "published": "2026-12-19T23:45:32+00:00",
+      "source": "Antara Kepri Kesra",
+      "color": "#2d6a4f"
+    },
+    {
+      "title": "AS Roma vs Juventus 0-3, Bianconeri naik ke posisi 6 klasemen",
+      "link": "https://kepri.antaranews.com/berita/277955/as-roma-vs-juventus-0-3-bianconeri-naik-ke-posisi-6-klasemen",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/20/1000923667.jpg\" />Juventus menutup tahun 2026 dengan manis seusai membungkam tuan rumah AS Roma 3-0&nbsp;dalam laga Liga Italia di Stadion Olimpico, Minggu (20/12). Gol-gol kemenangan tersebut dicetak oleh Randal K",
+      "published": "2026-12-19T23:37:26+00:00",
+      "source": "Antara Kepri",
+      "color": "#e63946"
+    },
+    {
+      "title": "AS Roma vs Juventus 0-3, Bianconeri naik ke posisi 6 klasemen",
+      "link": "https://kepri.antaranews.com/berita/277955/as-roma-vs-juventus-0-3-bianconeri-naik-ke-posisi-6-klasemen",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/20/1000923667.jpg\" />Juventus menutup tahun 2026 dengan manis seusai membungkam tuan rumah AS Roma 3-0&nbsp;dalam laga Liga Italia di Stadion Olimpico, Minggu (20/12). Gol-gol kemenangan tersebut dicetak oleh Randal K",
+      "published": "2026-12-19T23:37:26+00:00",
+      "source": "Antara Kepri Top News",
+      "color": "#c1121f"
+    },
+    {
+      "title": "AS Roma vs Juventus 0-3, Bianconeri naik ke posisi 6 klasemen",
+      "link": "https://kepri.antaranews.com/berita/277955/as-roma-vs-juventus-0-3-bianconeri-naik-ke-posisi-6-klasemen",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/20/1000923667.jpg\" />Juventus menutup tahun 2026 dengan manis seusai membungkam tuan rumah AS Roma 3-0&nbsp;dalam laga Liga Italia di Stadion Olimpico, Minggu (20/12). Gol-gol kemenangan tersebut dicetak oleh Randal K",
+      "published": "2026-12-19T23:37:26+00:00",
+      "source": "Antara Kepri Olahraga",
+      "color": "#f77f00"
+    },
+    {
+      "title": "Liverpool vs Tottenham 2-1, brace Gakpo bawa The Reds ke 3 besar",
+      "link": "https://kepri.antaranews.com/berita/277952/liverpool-vs-tottenham-2-1-brace-gakpo-bawa-the-reds-ke-3-besar",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/17/HZsUflEXUAAe7VR.jpg\" />Dua gol dari Cody Gakpo mengantarkan Liverpool memetik kemenangan 2-1 atas Tottenham Hotspur dalam lanjutan Liga Inggris di Stadion Anfield, Minggu (20/12).Tambahan tiga angka mengangkat kole",
+      "published": "2026-12-19T23:31:02+00:00",
+      "source": "Antara Kepri",
+      "color": "#e63946"
+    },
+    {
+      "title": "Liverpool vs Tottenham 2-1, brace Gakpo bawa The Reds ke 3 besar",
+      "link": "https://kepri.antaranews.com/berita/277952/liverpool-vs-tottenham-2-1-brace-gakpo-bawa-the-reds-ke-3-besar",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/17/HZsUflEXUAAe7VR.jpg\" />Dua gol dari Cody Gakpo mengantarkan Liverpool memetik kemenangan 2-1 atas Tottenham Hotspur dalam lanjutan Liga Inggris di Stadion Anfield, Minggu (20/12).Tambahan tiga angka mengangkat kole",
+      "published": "2026-12-19T23:31:02+00:00",
+      "source": "Antara Kepri Top News",
+      "color": "#c1121f"
+    },
+    {
+      "title": "Liverpool vs Tottenham 2-1, brace Gakpo bawa The Reds ke 3 besar",
+      "link": "https://kepri.antaranews.com/berita/277952/liverpool-vs-tottenham-2-1-brace-gakpo-bawa-the-reds-ke-3-besar",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/17/HZsUflEXUAAe7VR.jpg\" />Dua gol dari Cody Gakpo mengantarkan Liverpool memetik kemenangan 2-1 atas Tottenham Hotspur dalam lanjutan Liga Inggris di Stadion Anfield, Minggu (20/12).Tambahan tiga angka mengangkat kole",
+      "published": "2026-12-19T23:31:02+00:00",
+      "source": "Antara Kepri Olahraga",
+      "color": "#f77f00"
+    },
+    {
+      "title": "Man City vs Hull City 2-1, Brace Haaland bawa The Citizens ke posisi 2",
+      "link": "https://kepri.antaranews.com/berita/277949/man-city-vs-hull-city-2-1-brace-haaland-bawa-the-citizens-ke-posisi-2",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/20/1000101542.jpg\" />Dua gol dari Erling Haaland mengantarkan Manchester City memetik kemenangan tipis 2-1 saat menjamu Hull City dalam lanjutan Liga Inggris di Etihad Stadium, Sabtu (19/12).Meski sempat diwarnai blun",
+      "published": "2026-12-19T23:21:58+00:00",
+      "source": "Antara Kepri",
+      "color": "#e63946"
+    },
+    {
+      "title": "Man City vs Hull City 2-1, Brace Haaland bawa The Citizens ke posisi 2",
+      "link": "https://kepri.antaranews.com/berita/277949/man-city-vs-hull-city-2-1-brace-haaland-bawa-the-citizens-ke-posisi-2",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/20/1000101542.jpg\" />Dua gol dari Erling Haaland mengantarkan Manchester City memetik kemenangan tipis 2-1 saat menjamu Hull City dalam lanjutan Liga Inggris di Etihad Stadium, Sabtu (19/12).Meski sempat diwarnai blun",
+      "published": "2026-12-19T23:21:58+00:00",
+      "source": "Antara Kepri Top News",
+      "color": "#c1121f"
+    },
+    {
+      "title": "Man City vs Hull City 2-1, Brace Haaland bawa The Citizens ke posisi 2",
+      "link": "https://kepri.antaranews.com/berita/277949/man-city-vs-hull-city-2-1-brace-haaland-bawa-the-citizens-ke-posisi-2",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/20/1000101542.jpg\" />Dua gol dari Erling Haaland mengantarkan Manchester City memetik kemenangan tipis 2-1 saat menjamu Hull City dalam lanjutan Liga Inggris di Etihad Stadium, Sabtu (19/12).Meski sempat diwarnai blun",
+      "published": "2026-12-19T23:21:58+00:00",
+      "source": "Antara Kepri Olahraga",
+      "color": "#f77f00"
+    },
+    {
+      "title": "DPR minta investasi PT BAI berdampak bagi masyarakat",
+      "link": "https://kepri.antaranews.com/berita/277946/dpr-minta-investasi-pt-bai-berdampak-bagi-masyarakat",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/Facebook_creation_8068CD02-D13F-4ECD-B3DA-7755C3C8947A.jpeg\" />Komisi XIII DPR RI meminta investasi PT Bintan Alumina Indonesia (BAI) di Kawasan Ekonomi Khusus (KEK) Galang Batang, Kabupaten Bintan, Kepulauan Riau,",
+      "published": "2026-12-19T14:56:21+00:00",
+      "source": "Antara Kepri",
+      "color": "#e63946"
+    },
+    {
+      "title": "DPR minta investasi PT BAI berdampak bagi masyarakat",
+      "link": "https://kepri.antaranews.com/berita/277946/dpr-minta-investasi-pt-bai-berdampak-bagi-masyarakat",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/Facebook_creation_8068CD02-D13F-4ECD-B3DA-7755C3C8947A.jpeg\" />Komisi XIII DPR RI meminta investasi PT Bintan Alumina Indonesia (BAI) di Kawasan Ekonomi Khusus (KEK) Galang Batang, Kabupaten Bintan, Kepulauan Riau,",
+      "published": "2026-12-19T14:56:21+00:00",
+      "source": "Antara Kepri Top News",
+      "color": "#c1121f"
+    },
+    {
+      "title": "DPR minta investasi PT BAI berdampak bagi masyarakat",
+      "link": "https://kepri.antaranews.com/berita/277946/dpr-minta-investasi-pt-bai-berdampak-bagi-masyarakat",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/Facebook_creation_8068CD02-D13F-4ECD-B3DA-7755C3C8947A.jpeg\" />Komisi XIII DPR RI meminta investasi PT Bintan Alumina Indonesia (BAI) di Kawasan Ekonomi Khusus (KEK) Galang Batang, Kabupaten Bintan, Kepulauan Riau,",
+      "published": "2026-12-19T14:56:21+00:00",
+      "source": "Antara Kepri Politik",
+      "color": "#023e8a"
+    },
+    {
+      "title": "Polisi imbau pengguna jasa pelabuhan SBP tak bawa barang berlebihan saat Nataru",
+      "link": "https://kepri.antaranews.com/berita/277943/polisi-imbau-pengguna-jasa-pelabuhan-sbp-tak-bawa-barang-berlebihan-saat-nataru",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/Facebook_creation_F9E63441-0DD9-45EE-B35E-7946AE965467.jpeg\" />Kepolisian Sektor Kawasan Pelabuhan Tanjungpinang mengimbau pengguna jasa Pelabuhan Sri Bintan Pura (SBP) membawa barang secukupnya selama libur Natal",
+      "published": "2026-12-19T12:03:57+00:00",
+      "source": "Antara Kepri",
+      "color": "#e63946"
+    },
+    {
+      "title": "Polisi imbau pengguna jasa pelabuhan SBP tak bawa barang berlebihan saat Nataru",
+      "link": "https://kepri.antaranews.com/berita/277943/polisi-imbau-pengguna-jasa-pelabuhan-sbp-tak-bawa-barang-berlebihan-saat-nataru",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/Facebook_creation_F9E63441-0DD9-45EE-B35E-7946AE965467.jpeg\" />Kepolisian Sektor Kawasan Pelabuhan Tanjungpinang mengimbau pengguna jasa Pelabuhan Sri Bintan Pura (SBP) membawa barang secukupnya selama libur Natal",
+      "published": "2026-12-19T12:03:57+00:00",
+      "source": "Antara Kepri Top News",
+      "color": "#c1121f"
+    },
+    {
+      "title": "Polisi imbau pengguna jasa pelabuhan SBP tak bawa barang berlebihan saat Nataru",
+      "link": "https://kepri.antaranews.com/berita/277943/polisi-imbau-pengguna-jasa-pelabuhan-sbp-tak-bawa-barang-berlebihan-saat-nataru",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/Facebook_creation_F9E63441-0DD9-45EE-B35E-7946AE965467.jpeg\" />Kepolisian Sektor Kawasan Pelabuhan Tanjungpinang mengimbau pengguna jasa Pelabuhan Sri Bintan Pura (SBP) membawa barang secukupnya selama libur Natal",
+      "published": "2026-12-19T12:03:57+00:00",
+      "source": "Antara Kepri Hukum",
+      "color": "#6a0572"
+    },
+    {
+      "title": "DPR evaluasi koordinasi antarlembaga dalam menangani TPPO di Kepri",
+      "link": "https://kepri.antaranews.com/berita/277940/dpr-evaluasi-koordinasi-antarlembaga-dalam-menangani-tppo-di-kepri",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/IMG-20261219-WA0019_1.jpg\" />Komisi XIII DPR RI mengevaluasi koordinasi antarkementerian dan lembaga terkait, dalam hal pencegahan serta penanganan tindak pidana perdagangan orang (TPPO) di wilayah Provinsi Kepulau",
+      "published": "2026-12-19T11:32:16+00:00",
+      "source": "Antara Kepri",
+      "color": "#e63946"
+    },
+    {
+      "title": "DPR evaluasi koordinasi antarlembaga dalam menangani TPPO di Kepri",
+      "link": "https://kepri.antaranews.com/berita/277940/dpr-evaluasi-koordinasi-antarlembaga-dalam-menangani-tppo-di-kepri",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/IMG-20261219-WA0019_1.jpg\" />Komisi XIII DPR RI mengevaluasi koordinasi antarkementerian dan lembaga terkait, dalam hal pencegahan serta penanganan tindak pidana perdagangan orang (TPPO) di wilayah Provinsi Kepulau",
+      "published": "2026-12-19T11:32:16+00:00",
+      "source": "Antara Kepri Top News",
+      "color": "#c1121f"
+    },
+    {
+      "title": "DPR evaluasi koordinasi antarlembaga dalam menangani TPPO di Kepri",
+      "link": "https://kepri.antaranews.com/berita/277940/dpr-evaluasi-koordinasi-antarlembaga-dalam-menangani-tppo-di-kepri",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/IMG-20261219-WA0019_1.jpg\" />Komisi XIII DPR RI mengevaluasi koordinasi antarkementerian dan lembaga terkait, dalam hal pencegahan serta penanganan tindak pidana perdagangan orang (TPPO) di wilayah Provinsi Kepulau",
+      "published": "2026-12-19T11:32:16+00:00",
+      "source": "Antara Kepri Hukum",
+      "color": "#6a0572"
+    },
+    {
+      "title": "Perbatasan Kepri jadi sorotan, Komisi XIII DPR RI desak integrasi data tangani TPPO",
+      "link": "https://kepri.antaranews.com/berita/277937/perbatasan-kepri-jadi-sorotan-komisi-xiii-dpr-ri-desak-integrasi-data-tangani-tppo",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/IMG-20261219-WA0005_1.jpg\" />Kawasan perbatasan Kepulauan Riau (Kepri) kembali menjadi sorotan terkait maraknya persoalan Tindak Pidana Perdagangan Orang (TPPO).&nbsp;Masalah ini mengemuka dalam Kunjungan Kerja Res",
+      "published": "2026-12-19T10:41:19+00:00",
+      "source": "Antara Kepri",
+      "color": "#e63946"
+    },
+    {
+      "title": "Perbatasan Kepri jadi sorotan, Komisi XIII DPR RI desak integrasi data tangani TPPO",
+      "link": "https://kepri.antaranews.com/berita/277937/perbatasan-kepri-jadi-sorotan-komisi-xiii-dpr-ri-desak-integrasi-data-tangani-tppo",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/IMG-20261219-WA0005_1.jpg\" />Kawasan perbatasan Kepulauan Riau (Kepri) kembali menjadi sorotan terkait maraknya persoalan Tindak Pidana Perdagangan Orang (TPPO).&nbsp;Masalah ini mengemuka dalam Kunjungan Kerja Res",
+      "published": "2026-12-19T10:41:19+00:00",
+      "source": "Antara Kepri Top News",
+      "color": "#c1121f"
+    },
+    {
+      "title": "Perbatasan Kepri jadi sorotan, Komisi XIII DPR RI desak integrasi data tangani TPPO",
+      "link": "https://kepri.antaranews.com/berita/277937/perbatasan-kepri-jadi-sorotan-komisi-xiii-dpr-ri-desak-integrasi-data-tangani-tppo",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/IMG-20261219-WA0005_1.jpg\" />Kawasan perbatasan Kepulauan Riau (Kepri) kembali menjadi sorotan terkait maraknya persoalan Tindak Pidana Perdagangan Orang (TPPO).&nbsp;Masalah ini mengemuka dalam Kunjungan Kerja Res",
+      "published": "2026-12-19T10:41:19+00:00",
+      "source": "Antara Kepri Hukum",
+      "color": "#6a0572"
+    },
+    {
+      "title": "Jadwal pertandingan internasional Timnas Indonesia 2027",
+      "link": "https://kepri.antaranews.com/berita/277934/jadwal-pertandingan-internasional-timnas-indonesia-2027",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/11/10/pemusatan-latihan-timnas-indonesia-2903999.jpg\" />Tim nasional Indonesia&nbsp;menghadap jadwal padat pada tahun 2027 dengan sejumlah pertandingan internasional untuk tim putra dan putri berbagai kelompok usia yang",
+      "published": "2026-12-19T10:35:34+00:00",
+      "source": "Antara Kepri",
+      "color": "#e63946"
+    },
+    {
+      "title": "Jadwal pertandingan internasional Timnas Indonesia 2027",
+      "link": "https://kepri.antaranews.com/berita/277934/jadwal-pertandingan-internasional-timnas-indonesia-2027",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/11/10/pemusatan-latihan-timnas-indonesia-2903999.jpg\" />Tim nasional Indonesia&nbsp;menghadap jadwal padat pada tahun 2027 dengan sejumlah pertandingan internasional untuk tim putra dan putri berbagai kelompok usia yang",
+      "published": "2026-12-19T10:35:34+00:00",
+      "source": "Antara Kepri Top News",
+      "color": "#c1121f"
+    },
+    {
+      "title": "Jadwal pertandingan internasional Timnas Indonesia 2027",
+      "link": "https://kepri.antaranews.com/berita/277934/jadwal-pertandingan-internasional-timnas-indonesia-2027",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/11/10/pemusatan-latihan-timnas-indonesia-2903999.jpg\" />Tim nasional Indonesia&nbsp;menghadap jadwal padat pada tahun 2027 dengan sejumlah pertandingan internasional untuk tim putra dan putri berbagai kelompok usia yang",
+      "published": "2026-12-19T10:35:34+00:00",
+      "source": "Antara Kepri Olahraga",
+      "color": "#f77f00"
+    },
+    {
+      "title": "Pelabuhan ekspor dan impor Selat Lampa sudah dapat dimanfaatkan",
+      "link": "https://kepri.antaranews.com/berita/277931/pelabuhan-ekspor-dan-impor-selat-lampa-sudah-dapat-dimanfaatkan",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/298361.jpg\" />Pelabuhan Ekspor-Impor Selat Lampa di Kabupaten Natuna, Kepulauan Riau (Kepri), sudah dapat dimanfaatkan untuk mendukung aktivitas perdagangan dan distribusi barang, meskipun belum diresmikan.Kepala D",
+      "published": "2026-12-19T09:09:50+00:00",
+      "source": "Antara Kepri",
+      "color": "#e63946"
+    },
+    {
+      "title": "Pelabuhan ekspor dan impor Selat Lampa sudah dapat dimanfaatkan",
+      "link": "https://kepri.antaranews.com/berita/277931/pelabuhan-ekspor-dan-impor-selat-lampa-sudah-dapat-dimanfaatkan",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/298361.jpg\" />Pelabuhan Ekspor-Impor Selat Lampa di Kabupaten Natuna, Kepulauan Riau (Kepri), sudah dapat dimanfaatkan untuk mendukung aktivitas perdagangan dan distribusi barang, meskipun belum diresmikan.Kepala D",
+      "published": "2026-12-19T09:09:50+00:00",
+      "source": "Antara Kepri Top News",
+      "color": "#c1121f"
+    },
+    {
+      "title": "Pelabuhan ekspor dan impor Selat Lampa sudah dapat dimanfaatkan",
+      "link": "https://kepri.antaranews.com/berita/277931/pelabuhan-ekspor-dan-impor-selat-lampa-sudah-dapat-dimanfaatkan",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/298361.jpg\" />Pelabuhan Ekspor-Impor Selat Lampa di Kabupaten Natuna, Kepulauan Riau (Kepri), sudah dapat dimanfaatkan untuk mendukung aktivitas perdagangan dan distribusi barang, meskipun belum diresmikan.Kepala D",
+      "published": "2026-12-19T09:09:50+00:00",
+      "source": "Antara Kepri Ekonomi & FTZ",
+      "color": "#e85d04"
+    },
+    {
+      "title": "3 Koperasi desa merah putih di Natuna akan diresmikan pada Januari 2027",
+      "link": "https://kepri.antaranews.com/berita/277928/3-koperasi-desa-merah-putih-di-natuna-akan-diresmikan-pada-januari-2027",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/298271.jpg\" />Pemerintah Kabupaten (Pemkab) Natuna, Kepulauan Riau, menyebutkan sebanyak tiga Koperasi Desa/Kelurahan Merah Putih (KDMP) dijadwalkan diresmikan pada pertengahan Januari 2027 seiring dengan kesiapan",
+      "published": "2026-12-19T07:43:04+00:00",
+      "source": "Antara Kepri",
+      "color": "#e63946"
+    },
+    {
+      "title": "3 Koperasi desa merah putih di Natuna akan diresmikan pada Januari 2027",
+      "link": "https://kepri.antaranews.com/berita/277928/3-koperasi-desa-merah-putih-di-natuna-akan-diresmikan-pada-januari-2027",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/298271.jpg\" />Pemerintah Kabupaten (Pemkab) Natuna, Kepulauan Riau, menyebutkan sebanyak tiga Koperasi Desa/Kelurahan Merah Putih (KDMP) dijadwalkan diresmikan pada pertengahan Januari 2027 seiring dengan kesiapan",
+      "published": "2026-12-19T07:43:04+00:00",
+      "source": "Antara Kepri Top News",
+      "color": "#c1121f"
+    },
+    {
+      "title": "3 Koperasi desa merah putih di Natuna akan diresmikan pada Januari 2027",
+      "link": "https://kepri.antaranews.com/berita/277928/3-koperasi-desa-merah-putih-di-natuna-akan-diresmikan-pada-januari-2027",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/298271.jpg\" />Pemerintah Kabupaten (Pemkab) Natuna, Kepulauan Riau, menyebutkan sebanyak tiga Koperasi Desa/Kelurahan Merah Putih (KDMP) dijadwalkan diresmikan pada pertengahan Januari 2027 seiring dengan kesiapan",
+      "published": "2026-12-19T07:43:04+00:00",
+      "source": "Antara Kepri Kesra",
+      "color": "#2d6a4f"
+    },
+    {
+      "title": "Indonesia bawa 3 cabang olahraga masuk SEA Games 2027",
+      "link": "https://kepri.antaranews.com/berita/277925/indonesia-bawa-3-cabang-olahraga-masuk-sea-games-2027",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2025/12/13/Puja-Lestari-raih-medali-emas-speed-panjat-tebing-putri-13122025-Lmo-4A.jpg\" />Upaya diplomasi&nbsp;Indonesia dalam memperjuangkan penambahan cabang olahraga pada SEA Games 2027 Malaysia membuahkan hasil setelah ti",
+      "published": "2026-12-19T06:53:53+00:00",
+      "source": "Antara Kepri",
+      "color": "#e63946"
+    },
+    {
+      "title": "Indonesia bawa 3 cabang olahraga masuk SEA Games 2027",
+      "link": "https://kepri.antaranews.com/berita/277925/indonesia-bawa-3-cabang-olahraga-masuk-sea-games-2027",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2025/12/13/Puja-Lestari-raih-medali-emas-speed-panjat-tebing-putri-13122025-Lmo-4A.jpg\" />Upaya diplomasi&nbsp;Indonesia dalam memperjuangkan penambahan cabang olahraga pada SEA Games 2027 Malaysia membuahkan hasil setelah ti",
+      "published": "2026-12-19T06:53:53+00:00",
+      "source": "Antara Kepri Top News",
+      "color": "#c1121f"
+    },
+    {
+      "title": "Indonesia bawa 3 cabang olahraga masuk SEA Games 2027",
+      "link": "https://kepri.antaranews.com/berita/277925/indonesia-bawa-3-cabang-olahraga-masuk-sea-games-2027",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2025/12/13/Puja-Lestari-raih-medali-emas-speed-panjat-tebing-putri-13122025-Lmo-4A.jpg\" />Upaya diplomasi&nbsp;Indonesia dalam memperjuangkan penambahan cabang olahraga pada SEA Games 2027 Malaysia membuahkan hasil setelah ti",
+      "published": "2026-12-19T06:53:53+00:00",
+      "source": "Antara Kepri Olahraga",
+      "color": "#f77f00"
+    },
+    {
+      "title": "Lanud RSA Natuna bentuk karakter positif para pelajar lewat perkemahan",
+      "link": "https://kepri.antaranews.com/berita/277922/lanud-rsa-natuna-bentuk-karakter-positif-para-pelajar-lewat-perkemahan",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/297635.jpg\" />Pangkalan TNI Angkatan Udara (Lanud) Raden Sadjad (RSA) Natuna, Kepulauan Riau, membentuk karakter positif generasi muda melalui kegiatan Perkemahan Jumat, Sabtu, dan Minggu (Perjusami).Komandan Lanud",
+      "published": "2026-12-19T05:41:17+00:00",
+      "source": "Antara Kepri",
+      "color": "#e63946"
+    },
+    {
+      "title": "Lanud RSA Natuna bentuk karakter positif para pelajar lewat perkemahan",
+      "link": "https://kepri.antaranews.com/berita/277922/lanud-rsa-natuna-bentuk-karakter-positif-para-pelajar-lewat-perkemahan",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/297635.jpg\" />Pangkalan TNI Angkatan Udara (Lanud) Raden Sadjad (RSA) Natuna, Kepulauan Riau, membentuk karakter positif generasi muda melalui kegiatan Perkemahan Jumat, Sabtu, dan Minggu (Perjusami).Komandan Lanud",
+      "published": "2026-12-19T05:41:17+00:00",
+      "source": "Antara Kepri Top News",
+      "color": "#c1121f"
+    },
+    {
+      "title": "Lanud RSA Natuna bentuk karakter positif para pelajar lewat perkemahan",
+      "link": "https://kepri.antaranews.com/berita/277922/lanud-rsa-natuna-bentuk-karakter-positif-para-pelajar-lewat-perkemahan",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/297635.jpg\" />Pangkalan TNI Angkatan Udara (Lanud) Raden Sadjad (RSA) Natuna, Kepulauan Riau, membentuk karakter positif generasi muda melalui kegiatan Perkemahan Jumat, Sabtu, dan Minggu (Perjusami).Komandan Lanud",
+      "published": "2026-12-19T05:41:17+00:00",
+      "source": "Antara Kepri Kesra",
+      "color": "#2d6a4f"
+    },
+    {
+      "title": "Harga emas di Pegadaian Sabtu ini kompak turun",
+      "link": "https://kepri.antaranews.com/berita/277919/harga-emas-di-pegadaian-sabtu-ini-kompak-turun",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2025/12/31/Harga-Emas-Antam-Naik-210220-Ief-2.jpg\" />Harga emas di laman Pegadaian dikutip dari Jakarta, Sabtu, pukul 10.47 WIB, menunjukkan harga emas jenama Galeri24, Antam, dan UBS serempak turun masing-masing ke angka Rp2",
+      "published": "2026-12-19T04:19:45+00:00",
+      "source": "Antara Kepri Ekonomi & FTZ",
+      "color": "#e85d04"
+    },
+    {
+      "title": "PLN Batam teken 2 perjanjian pembangunan PLTGU berkapasitas 150 MW",
+      "link": "https://kepri.antaranews.com/berita/277913/pln-batam-teken-2-perjanjian-pembangunan-pltgu-berkapasitas-150-mw",
+      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/d8abc8f2-61fc-44c1-bd6a-041aa331f90c.jpeg\" />PT PLN Batam, Kepulauan Riau (Kepri) melakukan penandatanganan dua perjanjian strategis pembangunan Pembangkit Listrik Tenaga Gas dan Uap (PLTGU) Batam #2 berkapasitas 1",
+      "published": "2026-12-19T03:09:01+00:00",
+      "source": "Antara Kepri Kesra",
+      "color": "#2d6a4f"
     },
     {
       "title": "Liverpool vs Tottenham: De Zerbi siap tampil berani di Anfield",
@@ -183,40 +511,8 @@
       "link": "https://kepri.antaranews.com/berita/277901/harga-emas-antam-sabtu-19-desember-kembali-merosot",
       "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/05/14/IMG_7700.jpeg\" />Harga emas batangan Antam yang dipantau dari laman resmi Logam Mulia di Jakarta pada Sabtu (19/12) pukul 06.46 WIB turun sebesar Rp15.000, dari semula Rp2.473.000 menjadi Rp2.458.000 per gram.Semen",
       "published": "2026-12-19T00:13:20+00:00",
-      "source": "Antara Kepri",
-      "color": "#e63946"
-    },
-    {
-      "title": "Harga Emas Antam Sabtu 19 Desember kembali merosot",
-      "link": "https://kepri.antaranews.com/berita/277901/harga-emas-antam-sabtu-19-desember-kembali-merosot",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/05/14/IMG_7700.jpeg\" />Harga emas batangan Antam yang dipantau dari laman resmi Logam Mulia di Jakarta pada Sabtu (19/12) pukul 06.46 WIB turun sebesar Rp15.000, dari semula Rp2.473.000 menjadi Rp2.458.000 per gram.Semen",
-      "published": "2026-12-19T00:13:20+00:00",
-      "source": "Antara Kepri Top News",
-      "color": "#c1121f"
-    },
-    {
-      "title": "Harga Emas Antam Sabtu 19 Desember kembali merosot",
-      "link": "https://kepri.antaranews.com/berita/277901/harga-emas-antam-sabtu-19-desember-kembali-merosot",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/05/14/IMG_7700.jpeg\" />Harga emas batangan Antam yang dipantau dari laman resmi Logam Mulia di Jakarta pada Sabtu (19/12) pukul 06.46 WIB turun sebesar Rp15.000, dari semula Rp2.473.000 menjadi Rp2.458.000 per gram.Semen",
-      "published": "2026-12-19T00:13:20+00:00",
       "source": "Antara Kepri Ekonomi & FTZ",
       "color": "#e85d04"
-    },
-    {
-      "title": "Cuaca Kepri Sabtu ini, berpotensi hujan di Batam",
-      "link": "https://kepri.antaranews.com/berita/277898/cuaca-kepri-sabtu-ini-berpotensi-hujan-di-batam",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/10/IMG-20261210-WA0006_1.jpg\" />Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) Stasiun Meteorologi Kelas I Hang Nadim Batam memprakirakan kondisi cuaca di wilayah Kepulauan Riau pada Sabtu (19/12) secara umum be",
-      "published": "2026-12-19T00:05:31+00:00",
-      "source": "Antara Kepri",
-      "color": "#e63946"
-    },
-    {
-      "title": "Cuaca Kepri Sabtu ini, berpotensi hujan di Batam",
-      "link": "https://kepri.antaranews.com/berita/277898/cuaca-kepri-sabtu-ini-berpotensi-hujan-di-batam",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/10/IMG-20261210-WA0006_1.jpg\" />Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) Stasiun Meteorologi Kelas I Hang Nadim Batam memprakirakan kondisi cuaca di wilayah Kepulauan Riau pada Sabtu (19/12) secara umum be",
-      "published": "2026-12-19T00:05:31+00:00",
-      "source": "Antara Kepri Top News",
-      "color": "#c1121f"
     },
     {
       "title": "Cuaca Kepri Sabtu ini, berpotensi hujan di Batam",
@@ -231,22 +527,6 @@
       "link": "https://kepri.antaranews.com/berita/277895/polisi-amankan-senjata-api-di-kasus-kematian-pria-di-rumah-enji",
       "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/112702.jpg\" />Polda Metro Jaya mengamankan satu pucuk senjata api jenis Glock 26 kaliber 9 x 19 milimeter sebagai barang bukti dalam&nbsp;kasus kematian seorang pria berinisial SS (26) di kediaman HBH yang lebih di",
       "published": "2026-12-18T23:56:27+00:00",
-      "source": "Antara Kepri",
-      "color": "#e63946"
-    },
-    {
-      "title": "Polisi amankan senjata api di kasus kematian pria di rumah Enji",
-      "link": "https://kepri.antaranews.com/berita/277895/polisi-amankan-senjata-api-di-kasus-kematian-pria-di-rumah-enji",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/112702.jpg\" />Polda Metro Jaya mengamankan satu pucuk senjata api jenis Glock 26 kaliber 9 x 19 milimeter sebagai barang bukti dalam&nbsp;kasus kematian seorang pria berinisial SS (26) di kediaman HBH yang lebih di",
-      "published": "2026-12-18T23:56:27+00:00",
-      "source": "Antara Kepri Top News",
-      "color": "#c1121f"
-    },
-    {
-      "title": "Polisi amankan senjata api di kasus kematian pria di rumah Enji",
-      "link": "https://kepri.antaranews.com/berita/277895/polisi-amankan-senjata-api-di-kasus-kematian-pria-di-rumah-enji",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/112702.jpg\" />Polda Metro Jaya mengamankan satu pucuk senjata api jenis Glock 26 kaliber 9 x 19 milimeter sebagai barang bukti dalam&nbsp;kasus kematian seorang pria berinisial SS (26) di kediaman HBH yang lebih di",
-      "published": "2026-12-18T23:56:27+00:00",
       "source": "Antara Kepri Hukum",
       "color": "#6a0572"
     },
@@ -255,22 +535,6 @@
       "link": "https://kepri.antaranews.com/berita/277892/lecce-vs-inter-milan-1-5-nerazzurri-terus-bayangi-lazio-di-puncak",
       "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/image-2026-12-19T055212.935.jpg\" />Inter Milan terus menempel Lazio di puncak klasemen sementara seusai menundukkan tuan rumah Lecce dengan skor telak 5-1 pada laga pekan ke-16 Liga Italia 2026/2027 di Stadion Via",
       "published": "2026-12-18T23:31:19+00:00",
-      "source": "Antara Kepri",
-      "color": "#e63946"
-    },
-    {
-      "title": "Lecce vs Inter Milan 1-5, Nerazzurri terus bayangi Lazio di puncak",
-      "link": "https://kepri.antaranews.com/berita/277892/lecce-vs-inter-milan-1-5-nerazzurri-terus-bayangi-lazio-di-puncak",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/image-2026-12-19T055212.935.jpg\" />Inter Milan terus menempel Lazio di puncak klasemen sementara seusai menundukkan tuan rumah Lecce dengan skor telak 5-1 pada laga pekan ke-16 Liga Italia 2026/2027 di Stadion Via",
-      "published": "2026-12-18T23:31:19+00:00",
-      "source": "Antara Kepri Top News",
-      "color": "#c1121f"
-    },
-    {
-      "title": "Lecce vs Inter Milan 1-5, Nerazzurri terus bayangi Lazio di puncak",
-      "link": "https://kepri.antaranews.com/berita/277892/lecce-vs-inter-milan-1-5-nerazzurri-terus-bayangi-lazio-di-puncak",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/image-2026-12-19T055212.935.jpg\" />Inter Milan terus menempel Lazio di puncak klasemen sementara seusai menundukkan tuan rumah Lecce dengan skor telak 5-1 pada laga pekan ke-16 Liga Italia 2026/2027 di Stadion Via",
-      "published": "2026-12-18T23:31:19+00:00",
       "source": "Antara Kepri Olahraga",
       "color": "#f77f00"
     },
@@ -279,40 +543,8 @@
       "link": "https://kepri.antaranews.com/berita/277889/frosinone-vs-lazio-2-6-biancocelesti-kukuh-di-puncak-liga-italia",
       "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/image-2026-12-19T051446.138_1.jpg\" />Lazio kian kukuh memuncaki klasemen sementara seusai menundukkan tuan rumah Frosinone dengan skor telak 6-2 pada laga pekan ke-16 Liga Italia 2026/2027 di Stadion Benito Stirpe,",
       "published": "2026-12-18T23:27:16+00:00",
-      "source": "Antara Kepri",
-      "color": "#e63946"
-    },
-    {
-      "title": "Frosinone vs Lazio 2-6, Biancocelesti kukuh di puncak Liga Italia",
-      "link": "https://kepri.antaranews.com/berita/277889/frosinone-vs-lazio-2-6-biancocelesti-kukuh-di-puncak-liga-italia",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/image-2026-12-19T051446.138_1.jpg\" />Lazio kian kukuh memuncaki klasemen sementara seusai menundukkan tuan rumah Frosinone dengan skor telak 6-2 pada laga pekan ke-16 Liga Italia 2026/2027 di Stadion Benito Stirpe,",
-      "published": "2026-12-18T23:27:16+00:00",
-      "source": "Antara Kepri Top News",
-      "color": "#c1121f"
-    },
-    {
-      "title": "Frosinone vs Lazio 2-6, Biancocelesti kukuh di puncak Liga Italia",
-      "link": "https://kepri.antaranews.com/berita/277889/frosinone-vs-lazio-2-6-biancocelesti-kukuh-di-puncak-liga-italia",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/19/image-2026-12-19T051446.138_1.jpg\" />Lazio kian kukuh memuncaki klasemen sementara seusai menundukkan tuan rumah Frosinone dengan skor telak 6-2 pada laga pekan ke-16 Liga Italia 2026/2027 di Stadion Benito Stirpe,",
-      "published": "2026-12-18T23:27:16+00:00",
       "source": "Antara Kepri Olahraga",
       "color": "#f77f00"
-    },
-    {
-      "title": "Residu ditemukan di tangan korban tewas di rumah Enji Baskoro",
-      "link": "https://kepri.antaranews.com/berita/277886/residu-ditemukan-di-tangan-korban-tewas-di-rumah-enji-baskoro",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/IMG-20261218-WA0032-1.jpg\" />Kepala Satuan Reserse Kriminal Polres Metro Depok Kompol Andre Tri Putra menyatakan berdasarkan hasil scientific investigation, pemeriksaan saksi, serta laboratorium forensik, ditemukan",
-      "published": "2026-12-18T23:18:59+00:00",
-      "source": "Antara Kepri",
-      "color": "#e63946"
-    },
-    {
-      "title": "Residu ditemukan di tangan korban tewas di rumah Enji Baskoro",
-      "link": "https://kepri.antaranews.com/berita/277886/residu-ditemukan-di-tangan-korban-tewas-di-rumah-enji-baskoro",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/IMG-20261218-WA0032-1.jpg\" />Kepala Satuan Reserse Kriminal Polres Metro Depok Kompol Andre Tri Putra menyatakan berdasarkan hasil scientific investigation, pemeriksaan saksi, serta laboratorium forensik, ditemukan",
-      "published": "2026-12-18T23:18:59+00:00",
-      "source": "Antara Kepri Top News",
-      "color": "#c1121f"
     },
     {
       "title": "Residu ditemukan di tangan korban tewas di rumah Enji Baskoro",
@@ -327,40 +559,8 @@
       "link": "https://kepri.antaranews.com/berita/277883/persita-vs-persebaya-1-0-pendekar-cisadane-bertahan-di-3-besar",
       "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/05/18/Afrika.jpg\" />Gol tunggal Luquinhas mengantarkan Persita Tangerang menundukkan Persebaya Surabaya 1-0 pada laga pekan ke-15 BRI Super League di Stadion Internasional Banten, Jumat (18/12).Kemenangan ini membuat Per",
       "published": "2026-12-18T23:07:26+00:00",
-      "source": "Antara Kepri",
-      "color": "#e63946"
-    },
-    {
-      "title": "Persita vs Persebaya 1-0, Pendekar Cisadane bertahan di 3 besar",
-      "link": "https://kepri.antaranews.com/berita/277883/persita-vs-persebaya-1-0-pendekar-cisadane-bertahan-di-3-besar",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/05/18/Afrika.jpg\" />Gol tunggal Luquinhas mengantarkan Persita Tangerang menundukkan Persebaya Surabaya 1-0 pada laga pekan ke-15 BRI Super League di Stadion Internasional Banten, Jumat (18/12).Kemenangan ini membuat Per",
-      "published": "2026-12-18T23:07:26+00:00",
-      "source": "Antara Kepri Top News",
-      "color": "#c1121f"
-    },
-    {
-      "title": "Persita vs Persebaya 1-0, Pendekar Cisadane bertahan di 3 besar",
-      "link": "https://kepri.antaranews.com/berita/277883/persita-vs-persebaya-1-0-pendekar-cisadane-bertahan-di-3-besar",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/05/18/Afrika.jpg\" />Gol tunggal Luquinhas mengantarkan Persita Tangerang menundukkan Persebaya Surabaya 1-0 pada laga pekan ke-15 BRI Super League di Stadion Internasional Banten, Jumat (18/12).Kemenangan ini membuat Per",
-      "published": "2026-12-18T23:07:26+00:00",
       "source": "Antara Kepri Olahraga",
       "color": "#f77f00"
-    },
-    {
-      "title": "Dishub Kepri imbau warga tidak beli tiket lewat calo saat Nataru",
-      "link": "https://kepri.antaranews.com/berita/277880/dishub-kepri-imbau-warga-tidak-beli-tiket-lewat-calo-saat-nataru",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/Facebook_creation_227B540C-8563-4B62-A576-3E5B36D17027.jpeg\" />Dinas Perhubungan (Dishub) Provinsi Kepulauan Riau (Kepri) mewanti-wanti masyarakat agar tidak membeli tiket kapal melalui calo selama arus mudik dan b",
-      "published": "2026-12-18T15:47:18+00:00",
-      "source": "Antara Kepri",
-      "color": "#e63946"
-    },
-    {
-      "title": "Dishub Kepri imbau warga tidak beli tiket lewat calo saat Nataru",
-      "link": "https://kepri.antaranews.com/berita/277880/dishub-kepri-imbau-warga-tidak-beli-tiket-lewat-calo-saat-nataru",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/Facebook_creation_227B540C-8563-4B62-A576-3E5B36D17027.jpeg\" />Dinas Perhubungan (Dishub) Provinsi Kepulauan Riau (Kepri) mewanti-wanti masyarakat agar tidak membeli tiket kapal melalui calo selama arus mudik dan b",
-      "published": "2026-12-18T15:47:18+00:00",
-      "source": "Antara Kepri Top News",
-      "color": "#c1121f"
     },
     {
       "title": "Dishub Kepri imbau warga tidak beli tiket lewat calo saat Nataru",
@@ -375,22 +575,6 @@
       "link": "https://kepri.antaranews.com/berita/277877/bandara-rhf-tanjungpinang-prediksi-puncak-penumpang-nataru-21-desember",
       "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/20261218_171947.jpg\" />Bandara Internasional Raja Haji Fisabilillah (RHF) Tanjungpinang, Kepulauan Riau (Kepri) memprediksi puncak arus kepadatan penumpang musim Natal dan Tahun Baru (Nataru) terjadi pada 21 Desemb",
       "published": "2026-12-18T11:34:43+00:00",
-      "source": "Antara Kepri",
-      "color": "#e63946"
-    },
-    {
-      "title": "Bandara RHF Tanjungpinang prediksi puncak penumpang Nataru 21 Desember",
-      "link": "https://kepri.antaranews.com/berita/277877/bandara-rhf-tanjungpinang-prediksi-puncak-penumpang-nataru-21-desember",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/20261218_171947.jpg\" />Bandara Internasional Raja Haji Fisabilillah (RHF) Tanjungpinang, Kepulauan Riau (Kepri) memprediksi puncak arus kepadatan penumpang musim Natal dan Tahun Baru (Nataru) terjadi pada 21 Desemb",
-      "published": "2026-12-18T11:34:43+00:00",
-      "source": "Antara Kepri Top News",
-      "color": "#c1121f"
-    },
-    {
-      "title": "Bandara RHF Tanjungpinang prediksi puncak penumpang Nataru 21 Desember",
-      "link": "https://kepri.antaranews.com/berita/277877/bandara-rhf-tanjungpinang-prediksi-puncak-penumpang-nataru-21-desember",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/20261218_171947.jpg\" />Bandara Internasional Raja Haji Fisabilillah (RHF) Tanjungpinang, Kepulauan Riau (Kepri) memprediksi puncak arus kepadatan penumpang musim Natal dan Tahun Baru (Nataru) terjadi pada 21 Desemb",
-      "published": "2026-12-18T11:34:43+00:00",
       "source": "Antara Kepri Ekonomi & FTZ",
       "color": "#e85d04"
     },
@@ -399,40 +583,8 @@
       "link": "https://kepri.antaranews.com/berita/277874/polda-kepri-kerahkan-1500-personel-pengamanan-nataru",
       "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/IMG_8261.jpeg\" />Kepolisian Daerah Kepulauan Riau (Polda Kepri) mengerahkan sekitar 1.500 personel Polri dan menyiapkan 41 pos pengamanan, pelayanan, serta pos terpadu untuk mengamankan perayaan Natal 2026 dan Tahu",
       "published": "2026-12-18T10:46:42+00:00",
-      "source": "Antara Kepri",
-      "color": "#e63946"
-    },
-    {
-      "title": "Polda Kepri kerahkan 1.500 personel pengamanan Nataru",
-      "link": "https://kepri.antaranews.com/berita/277874/polda-kepri-kerahkan-1500-personel-pengamanan-nataru",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/IMG_8261.jpeg\" />Kepolisian Daerah Kepulauan Riau (Polda Kepri) mengerahkan sekitar 1.500 personel Polri dan menyiapkan 41 pos pengamanan, pelayanan, serta pos terpadu untuk mengamankan perayaan Natal 2026 dan Tahu",
-      "published": "2026-12-18T10:46:42+00:00",
-      "source": "Antara Kepri Top News",
-      "color": "#c1121f"
-    },
-    {
-      "title": "Polda Kepri kerahkan 1.500 personel pengamanan Nataru",
-      "link": "https://kepri.antaranews.com/berita/277874/polda-kepri-kerahkan-1500-personel-pengamanan-nataru",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/IMG_8261.jpeg\" />Kepolisian Daerah Kepulauan Riau (Polda Kepri) mengerahkan sekitar 1.500 personel Polri dan menyiapkan 41 pos pengamanan, pelayanan, serta pos terpadu untuk mengamankan perayaan Natal 2026 dan Tahu",
-      "published": "2026-12-18T10:46:42+00:00",
       "source": "Antara Kepri Hukum",
       "color": "#6a0572"
-    },
-    {
-      "title": "BNPB imbau masyarakat ikuti arahan resmi usai gempa 6,3 Sabu Raijua",
-      "link": "https://kepri.antaranews.com/berita/277871/bnpb-imbau-masyarakat-ikuti-arahan-resmi-usai-gempa-63-sabu-raijua",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/11/06/FotoGrid_20261028_194733098.jpg\" />Badan Nasional Penanggulangan Bencana (BNPB) mengimbau masyarakat untuk tetap tenang dan mengikuti petunjuk resmi pemerintah menyusul gempa bumi berkekuatan magnitudo 6,3 yang ter",
-      "published": "2026-12-18T10:23:37+00:00",
-      "source": "Antara Kepri",
-      "color": "#e63946"
-    },
-    {
-      "title": "BNPB imbau masyarakat ikuti arahan resmi usai gempa 6,3 Sabu Raijua",
-      "link": "https://kepri.antaranews.com/berita/277871/bnpb-imbau-masyarakat-ikuti-arahan-resmi-usai-gempa-63-sabu-raijua",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/11/06/FotoGrid_20261028_194733098.jpg\" />Badan Nasional Penanggulangan Bencana (BNPB) mengimbau masyarakat untuk tetap tenang dan mengikuti petunjuk resmi pemerintah menyusul gempa bumi berkekuatan magnitudo 6,3 yang ter",
-      "published": "2026-12-18T10:23:37+00:00",
-      "source": "Antara Kepri Top News",
-      "color": "#c1121f"
     },
     {
       "title": "BNPB imbau masyarakat ikuti arahan resmi usai gempa 6,3 Sabu Raijua",
@@ -441,22 +593,6 @@
       "published": "2026-12-18T10:23:37+00:00",
       "source": "Antara Kepri Kesra",
       "color": "#2d6a4f"
-    },
-    {
-      "title": "DPRD: Hari Jadi Batam bukan sekadar mengenang sejarah, tapi menatap masa depan",
-      "link": "https://kepri.antaranews.com/berita/277868/dprd-hari-jadi-batam-bukan-sekadar-mengenang-sejarah-tapi-menatap-masa-depan",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/IMG_3469.jpeg\" />Ketua DPRD Kota Batam Muhammad Kamaluddin mengajak seluruh elemen masyarakat menjadikan peringatan Hari Jadi Batam ke-197 sebagai momentum untuk memperkuat kebersamaan dan membangun masa depan daer",
-      "published": "2026-12-18T09:48:19+00:00",
-      "source": "Antara Kepri",
-      "color": "#e63946"
-    },
-    {
-      "title": "DPRD: Hari Jadi Batam bukan sekadar mengenang sejarah, tapi menatap masa depan",
-      "link": "https://kepri.antaranews.com/berita/277868/dprd-hari-jadi-batam-bukan-sekadar-mengenang-sejarah-tapi-menatap-masa-depan",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/IMG_3469.jpeg\" />Ketua DPRD Kota Batam Muhammad Kamaluddin mengajak seluruh elemen masyarakat menjadikan peringatan Hari Jadi Batam ke-197 sebagai momentum untuk memperkuat kebersamaan dan membangun masa depan daer",
-      "published": "2026-12-18T09:48:19+00:00",
-      "source": "Antara Kepri Top News",
-      "color": "#c1121f"
     },
     {
       "title": "DPRD: Hari Jadi Batam bukan sekadar mengenang sejarah, tapi menatap masa depan",
@@ -619,38 +755,6 @@
       "color": "#2d6a4f"
     },
     {
-      "title": "Fleetwood vs Everton 0-4, The Toffees ke semifinal Piala Liga Inggris",
-      "link": "https://kepri.antaranews.com/berita/277790/fleetwood-vs-everton-0-4-the-toffees-ke-semifinal-piala-liga-inggris",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/1000100772.jpg\" />Everton memastikan tempat di babak semifinal Piala Liga Inggris (Carabao Cup) 2026/2027 seusai menundukkan tuan rumah Fleetwood Town dengan skor telak 4-0 pada laga perempat final di Highbury Stad",
-      "published": "2026-12-17T23:18:56+00:00",
-      "source": "Antara Kepri Olahraga",
-      "color": "#f77f00"
-    },
-    {
-      "title": "Persib vs JDT 0-0, Maung Bandung posisi 2 klasemen Grup B Shopee Cup",
-      "link": "https://kepri.antaranews.com/berita/277787/persib-vs-jdt-0-0-maung-bandung-posisi-2-klasemen-grup-b-shopee-cup",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/17/IMG_5944.jpeg\" />Persib Bandung harus puas berbagi satu angka seusai bermain imbang tanpa gol melawan&nbsp;Johor Darul Ta&rsquo;zim (JDT) pada lanjutan fase Grup B ASEAN Club Championship (ACC) Shopee Cup 2026/2027",
-      "published": "2026-12-17T23:12:06+00:00",
-      "source": "Antara Kepri Olahraga",
-      "color": "#f77f00"
-    },
-    {
-      "title": "PSM Makassar vs Garudayaksa FC 2-3, Juku Eja tertahan di posisi 11",
-      "link": "https://kepri.antaranews.com/berita/277784/psm-makassar-vs-garudayaksa-fc-2-3-juku-eja-tertahan-di-posisi-11",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/17/193253.jpg\" />Garudayaksa FC sukses bangkit&nbsp;untuk menundukkan tuan rumah PSM Makassar dengan skor 3-2 pada laga pekan ke-15 Super League di Stadion Gelora B.J. Habibie, Parepare, Kamis (17/12).Tambahan tiga po",
-      "published": "2026-12-17T23:04:43+00:00",
-      "source": "Antara Kepri Olahraga",
-      "color": "#f77f00"
-    },
-    {
-      "title": "Real Avila vs Madrid 1-3, Los Blancos ke 16 besar Piala Raja",
-      "link": "https://kepri.antaranews.com/berita/277781/real-avila-vs-madrid-1-3-los-blancos-ke-16-besar-piala-raja",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/18/1000100768.jpg\" />Real Madrid mengunci satu tempat di babak 16 besar Piala Raja (Copa del Rey) 2026/2027 seusai menundukkan klub kasta keempat, Real Avila, dengan skor 3-1 pada laga babak 32 besar di Estadio Munici",
-      "published": "2026-12-17T22:55:33+00:00",
-      "source": "Antara Kepri Olahraga",
-      "color": "#f77f00"
-    },
-    {
       "title": "RSUD RAT Kepri telah terima tujuh bantuan alkes dari Kemenkes RI",
       "link": "https://kepri.antaranews.com/berita/277778/rsud-rat-kepri-telah-terima-tujuh-bantuan-alkes-dari-kemenkes-ri",
       "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/17/Facebook_creation_08AB22D7-941D-44B2-9A45-D3329FF3EB00.jpeg\" />Rumah Sakit Umum Daerah Raja Ahmad Tabib (RSUD RAT) milik Pemerintah Provinsi Kepulauan Riau (Kepri) telah menerima tujuh peralatan kesehatan (Alkes),",
@@ -667,60 +771,12 @@
       "color": "#2d6a4f"
     },
     {
-      "title": "Juara WBC Nicolson perpanjang kontrak dengan MVP",
-      "link": "https://kepri.antaranews.com/berita/277772/juara-wbc-nicolson-perpanjang-kontrak-dengan-mvp",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/09/IMG_20261209_163050.jpg\" />Juara dunia kelas super bantam putri World Boxing Council (WBC) Skye Nicolson memperpanjang kontrak dengan promotor Most Valuable Promotions (MVP) untuk mengincar juara sejati era empat s",
-      "published": "2026-12-17T10:11:33+00:00",
-      "source": "Antara Kepri Olahraga",
-      "color": "#f77f00"
-    },
-    {
-      "title": "RSUD Kepri siaga layanan 24 jam antisipasi lonjakan pasien saat Natal dan Tahun Baru",
-      "link": "https://kepri.antaranews.com/berita/277766/rsud-kepri-siaga-layanan-24-jam-antisipasi-lonjakan-pasien-saat-natal-dan-tahun-baru",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/17/Facebook_creation_0F768DFE-33E0-4889-8D7C-3AB0F73A57C3.jpeg\" />Rumah Sakit Umum Daerah Raja Ahmad Tabib (RSUD RAT) milik Pemerintah Provinsi Kepulauan Riau (Kepri) menyiagakan layanan kegawatdaruratan 24 jam guna m",
-      "published": "2026-12-17T09:16:06+00:00",
-      "source": "Antara Kepri Kesra",
-      "color": "#2d6a4f"
-    },
-    {
       "title": "DPRD Batam soroti kesiapan transportasi dan pelayanan publik jelang Nataru",
       "link": "https://kepri.antaranews.com/berita/277763/dprd-batam-soroti-kesiapan-transportasi-dan-pelayanan-publik-jelang-nataru",
       "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/17/IMG_3456.jpeg\" />Ketua DPRD Kota Batam Muhammad Kamaluddin menyoroti kesiapan transportasi dan pelayanan publik dalam menghadapi peningkatan mobilitas masyarakat selama perayaan Natal 2026 dan Tahun Baru 2027 (Nata",
       "published": "2026-12-17T09:14:06+00:00",
       "source": "Antara Kepri Politik",
       "color": "#023e8a"
-    },
-    {
-      "title": "Pagelaran Sabang Merauke meriahkan perayaan Tahun Baru di LagoiFest Bintan",
-      "link": "https://kepri.antaranews.com/berita/277760/pagelaran-sabang-merauke-meriahkan-perayaan-tahun-baru-di-lagoifest-bintan",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/17/IMG_3455.png\" />Pagelaran Sabang Merauke akan tampil untuk pertama kalinya dalam rangkaian perayaan pergantian tahun melalui LagoiFest 2026 yang digelar di kawasan Lagoi Bay, Bintan Resorts, Kabupaten Bintan, Kepul",
-      "published": "2026-12-17T08:55:30+00:00",
-      "source": "Antara Kepri Kesra",
-      "color": "#2d6a4f"
-    },
-    {
-      "title": "Persib vs BG Pathum United di 16 besar ACL 2, leg kedua di GBLA",
-      "link": "https://kepri.antaranews.com/berita/277757/persib-vs-bg-pathum-united-di-16-besar-acl-2-leg-kedua-di-gbla",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/10/15/Persib-Bandung-Menang-Melawan-The-Cong-Viettel-FC-141026-DAN-08.jpg\" />Persib Bandung, dipastikan berhadapan dengan klub asal Thailand, BG Pathum United, pada babak 16 besar AFC Champions League Two (ACL 2) 2026/20",
-      "published": "2026-12-17T08:34:29+00:00",
-      "source": "Antara Kepri Olahraga",
-      "color": "#f77f00"
-    },
-    {
-      "title": "Tim SAR gabungan temukan anak yang hilang di Bintan dalam keadaan meninggal",
-      "link": "https://kepri.antaranews.com/berita/277754/tim-sar-gabungan-temukan-anak-yang-hilang-di-bintan-dalam-keadaan-meninggal",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/17/IMG-20261217-WA0027.jpg\" />Tim SAR Gabungan berhasil menemukan seorang anak perempuan yang sebelumnya dilaporkan hilang di sekitar hutan Kampung Sei Datuk, Kecamatan Bintan Timur, Kabupaten Bintan, Kepulauan Riau (",
-      "published": "2026-12-17T08:27:08+00:00",
-      "source": "Antara Kepri Kesra",
-      "color": "#2d6a4f"
-    },
-    {
-      "title": "590 kasus HIV sepanjang 2026 di Batam, Didominasi kelompok usia 25-49 tahun",
-      "link": "https://kepri.antaranews.com/berita/277751/590-kasus-hiv-sepanjang-2026-di-batam-didominasi-kelompok-usia-25-49-tahun",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/17/d14bad0c-2b40-4514-a395-69899336e0cb.jpeg\" />Dinas Kesehatan (Dinkes) Kota Batam, Kepulauan Riau (Kepri) mencatat 590 kasus baru Human Immunodeficiency Virus (HIV) hingga November 2026, dengan mayoritas kasus ditem",
-      "published": "2026-12-17T08:19:02+00:00",
-      "source": "Antara Kepri Kesra",
-      "color": "#2d6a4f"
     },
     {
       "title": "Polresta Barelang luncurkan e-Book KELAS permudah siswa belajar lalu lintas",
@@ -779,14 +835,6 @@
       "color": "#023e8a"
     },
     {
-      "title": "Arosa vs Atletico Madrid 0-5, Los Rojiblancos ke 16 besar Piala Raja",
-      "link": "https://kepri.antaranews.com/berita/277706/arosa-vs-atletico-madrid-0-5-los-rojiblancos-ke-16-besar-piala-raja",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/07/IMG_20261207_062238.jpg\" />Atletico Madrid memastikan tiket ke babak 16 besar Piala Raja (Copa del Rey) 2026/2027 seusai menundukkan klub kasta keempat, Arosa, lima gol tanpa balas pada laga babak 32 besar di Stadi",
-      "published": "2026-12-17T01:25:50+00:00",
-      "source": "Antara Kepri Olahraga",
-      "color": "#f77f00"
-    },
-    {
       "title": "Harga emas Antam Kamis 17 Desember turun Rp25.000",
       "link": "https://kepri.antaranews.com/berita/277703/harga-emas-antam-kamis-17-desember-turun-rp25000",
       "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/10/23/emas-antam.jpg\" />Harga emas batangan PT Aneka Tambang Tbk (Antam) yang dipantau melalui laman resmi Logam Mulia, Jakarta, Kamis (17/12) pukul 06.37 WIB, tercatat merosot sebesar Rp25.000 dari semula Rp2.483.000 me",
@@ -819,30 +867,6 @@
       "color": "#6a0572"
     },
     {
-      "title": "Polisi terjatuh dari lantai 4 area parkir ITC Fatmawati Jaksel",
-      "link": "https://kepri.antaranews.com/berita/277646/polisi-terjatuh-dari-lantai-4-area-parkir-itc-fatmawati-jaksel",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/16/1001205276.jpg\" />Seorang anggota kepolisian berinisial L (26) ditemukan tergeletak di area parkir ITC Fatmawati, Jakarta Selatan (Jaksel), setelah terjatuh dari lantai empat gedung tersebut pada Selasa (15/12) sia",
-      "published": "2026-12-16T08:45:04+00:00",
-      "source": "Antara Kepri Hukum",
-      "color": "#6a0572"
-    },
-    {
-      "title": "KPK panggil 2 ketua fraksi hingga 3 wakil ketua DPRD Kabupaten Klaten",
-      "link": "https://kepri.antaranews.com/berita/277643/kpk-panggil-2-ketua-fraksi-hingga-3-wakil-ketua-dprd-kabupaten-klaten",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/04/pemeriksaan-tersangka-muhammad-amin-wahyu-utomo-2921783.jpg\" />Komisi Pemberantasan Korupsi memanggil dua ketua fraksi hingga tiga wakil ketua DPRD Kabupaten Klaten, Jawa Tengah, untuk diperiksa sebagai saksi kasus",
-      "published": "2026-12-16T08:31:47+00:00",
-      "source": "Antara Kepri Hukum",
-      "color": "#6a0572"
-    },
-    {
-      "title": "KPK usut dugaan PT CMC berikan sejumlah uang untuk Kadis PUPR Bengkulu",
-      "link": "https://kepri.antaranews.com/berita/277640/kpk-usut-dugaan-pt-cmc-berikan-sejumlah-uang-untuk-kadis-pupr-bengkulu",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/16/IMG_0082.jpg\" />Komisi Pemberantasan Korupsi (KPK) mendalami dugaan PT Cahaya Mas Cemerlang (CMC) memberikan sejumlah uang untuk Kepala Dinas Pekerjaan Umum dan Penataan Ruang Provinsi Bengkulu berinisial TS.KPK ju",
-      "published": "2026-12-16T07:52:00+00:00",
-      "source": "Antara Kepri Hukum",
-      "color": "#6a0572"
-    },
-    {
       "title": "Harga emas di Pegadaian Rabu ini",
       "link": "https://kepri.antaranews.com/berita/277610/harga-emas-di-pegadaian-rabu-ini",
       "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/05/04/inflasi-jateng-pada-april-2026-2783864.jpg\" />Harga emas di laman Pegadaian dikutip dari Pemalang, Rabu pukul 10.45 WIB, menunjukkan harga emas jenama Galeri24, Antam, dan UBS masing-masing di angka Rp2.346.000, Rp",
@@ -865,22 +889,6 @@
       "published": "2026-12-16T03:37:46+00:00",
       "source": "Antara Kepri Politik",
       "color": "#023e8a"
-    },
-    {
-      "title": "Harga emas Antam hari ini naik",
-      "link": "https://kepri.antaranews.com/berita/277592/harga-emas-antam-hari-ini-naik",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/10/31/harga-emas-antam-turun-2829983.jpg\" />Harga emas Antam&nbsp;di laman Logam Mulia dipantau di Cirebon, Jawa Barat, Rabu pukul 09.09 WIB, naik Rp12.000 dari semula Rp2.471.000 menjadi Rp2.483.000 per gram.Berikut daf",
-      "published": "2026-12-16T02:53:29+00:00",
-      "source": "Antara Kepri Ekonomi & FTZ",
-      "color": "#e85d04"
-    },
-    {
-      "title": "PLN Natuna tambah tiga mesin guna perkuat layanan listrik perbatasan",
-      "link": "https://kepri.antaranews.com/berita/277562/pln-natuna-tambah-tiga-mesin-guna-perkuat-layanan-listrik-perbatasan",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/15/111355.jpg\" />PT PLN (Persero) menambah tiga unit mesin pembangkit listrik tenaga diesel (PLTD) dengan total kapasitas 3 megawatt (MW) untuk memperkuat pasokan listrik di Kabupaten Natuna, Kepulauan Riau, yang meru",
-      "published": "2026-12-15T12:26:46+00:00",
-      "source": "Antara Kepri Ekonomi & FTZ",
-      "color": "#e85d04"
     },
     {
       "title": "Wapres Amran ajak jutaan anggota KKSS jadi obor kebaikan bangsa",
@@ -951,14 +959,6 @@
       "link": "https://kepri.antaranews.com/berita/276927/amran-mengaku-deg-degan-jelang-pemilihan-wapres",
       "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/10/6FEF5B90-B4C2-40F1-9DDA-D737A8F628DE.jpeg\" />Calon Wakil Presiden (Cawapres) Andi Amran Sulaiman mengaku merasakan ketegangan sehari menjelang pemilihan wapres, namun menegaskan akan mengikuti seluruh mekanisme yan",
       "published": "2026-12-10T02:06:27+00:00",
-      "source": "Antara Kepri Politik",
-      "color": "#023e8a"
-    },
-    {
-      "title": "Gadi Eisenkot bersiap ambil alih pemerintahan baru, Netanyahu gelar aksi demo",
-      "link": "https://kepri.antaranews.com/berita/276855/gadi-eisenkot-bersiap-ambil-alih-pemerintahan-baru-netanyahu-gelar-aksi-demo",
-      "summary": "<img align=\"left\" border=\"0\" src=\"https://img.antaranews.com/cache/800x533/2026/12/01/Gadi-Eisenkot-Israel.jpg\" />Gadi Eisenkot bersiap mengambil alih pemerintahan Israel setelah mengantongi dukungan untuk membentuk kabinet baru, sementara kepala otoritas sementara Benjamin Netanyahu menggalang duku",
-      "published": "2026-12-09T08:15:58+00:00",
       "source": "Antara Kepri Politik",
       "color": "#023e8a"
     },
